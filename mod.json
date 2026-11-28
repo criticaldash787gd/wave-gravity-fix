@@ -1,5 +1,5 @@
 {
-    "geode": "5.0.0",
+    "geode": "5.11.2",
     "gd": {
         "win": "2.2081",
         "android": "2.2081",
@@ -9,7 +9,7 @@
     "version": "v1.0.0",
     "id": "galaxzzyxd.wave-ignores-gravity",
     "name": "Wave Ignores Gravity",
-    "developer": "GalaxzyXD",
+    "developer": "GalaxzzyXD",
     "description": "Upside-down gravity no longer affects the wave. Other gamemodes still flip normally.",
     "settings": {
         "enabled": {
